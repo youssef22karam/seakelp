@@ -1,0 +1,16 @@
+{
+  "file": "shipwreck.jpg",
+  "size": 170669,
+  "sha256": "53355605d15976182b16c430e4b60c8be88f19f1e78304114f1281b20e190678",
+  "parts": [
+    "shipwreck.part01.b64",
+    "shipwreck.part02.b64",
+    "shipwreck.part03.b64",
+    "shipwreck.part04.b64",
+    "shipwreck.part05.b64",
+    "shipwreck.part06.b64",
+    "shipwreck.part07.b64",
+    "shipwreck.part08.b64",
+    "shipwreck.part09.b64"
+  ]
+}

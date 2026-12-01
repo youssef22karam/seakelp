@@ -1,0 +1,12 @@
+node_modules/
+dev.html
+.github/screenshots/kelp-forest.jpg
+.github/screenshots/light-rays.jpg
+.github/screenshots/purple-grotto.jpg
+.github/screenshots/shipwreck.jpg
+.github/screenshots/sponge-garden.jpg
+.github/screenshots/whale-fluke.jpg
+index.html
+source/src/main.js
+source/src/shaders.js
+source/src/world.js

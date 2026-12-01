@@ -1,0 +1,18 @@
+{
+  "file": "light-rays.jpg",
+  "size": 212744,
+  "sha256": "4d1ceace9fa8bb71bfaf0fdc029b2001c78e2253862ba24182eea16db7cbdbcd",
+  "parts": [
+    "light-rays.part01.b64",
+    "light-rays.part02.b64",
+    "light-rays.part03.b64",
+    "light-rays.part04.b64",
+    "light-rays.part05.b64",
+    "light-rays.part06.b64",
+    "light-rays.part07.b64",
+    "light-rays.part08.b64",
+    "light-rays.part09.b64",
+    "light-rays.part10.b64",
+    "light-rays.part11.b64"
+  ]
+}

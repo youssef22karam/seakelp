@@ -1,0 +1,18 @@
+{
+  "file": "sponge-garden.jpg",
+  "size": 229287,
+  "sha256": "26cef3de600380f63bf3ea66e7226736de617f6e5af2a4eb760368aad118bbbd",
+  "parts": [
+    "sponge-garden.part01.b64",
+    "sponge-garden.part02.b64",
+    "sponge-garden.part03.b64",
+    "sponge-garden.part04.b64",
+    "sponge-garden.part05.b64",
+    "sponge-garden.part06.b64",
+    "sponge-garden.part07.b64",
+    "sponge-garden.part08.b64",
+    "sponge-garden.part09.b64",
+    "sponge-garden.part10.b64",
+    "sponge-garden.part11.b64"
+  ]
+}

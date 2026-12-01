@@ -1,0 +1,19 @@
+{
+  "file": "purple-grotto.jpg",
+  "size": 244766,
+  "sha256": "c5221bca32e4f6d4a8649f6579763daa7b06716de06aa9a4a338d0f8968e152b",
+  "parts": [
+    "purple-grotto.part01.b64",
+    "purple-grotto.part02.b64",
+    "purple-grotto.part03.b64",
+    "purple-grotto.part04.b64",
+    "purple-grotto.part05.b64",
+    "purple-grotto.part06.b64",
+    "purple-grotto.part07.b64",
+    "purple-grotto.part08.b64",
+    "purple-grotto.part09.b64",
+    "purple-grotto.part10.b64",
+    "purple-grotto.part11.b64",
+    "purple-grotto.part12.b64"
+  ]
+}

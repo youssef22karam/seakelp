@@ -1,0 +1,21 @@
+{
+  "file": "whale-fluke.jpg",
+  "size": 284715,
+  "sha256": "4230b5175b294c7b5706167c9b5eaa311b98ec5628bd581efc74a5ae662af043",
+  "parts": [
+    "whale-fluke.part01.b64",
+    "whale-fluke.part02.b64",
+    "whale-fluke.part03.b64",
+    "whale-fluke.part04.b64",
+    "whale-fluke.part05.b64",
+    "whale-fluke.part06.b64",
+    "whale-fluke.part07.b64",
+    "whale-fluke.part08.b64",
+    "whale-fluke.part09.b64",
+    "whale-fluke.part10.b64",
+    "whale-fluke.part11.b64",
+    "whale-fluke.part12.b64",
+    "whale-fluke.part13.b64",
+    "whale-fluke.part14.b64"
+  ]
+}

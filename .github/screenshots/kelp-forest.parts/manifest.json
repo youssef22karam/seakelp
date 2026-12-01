@@ -1,0 +1,17 @@
+{
+  "file": "kelp-forest.jpg",
+  "size": 209829,
+  "sha256": "2d45d74df81795a82943466a97ab449b453efeca864b0e515662988a3730980c",
+  "parts": [
+    "kelp-forest.part01.b64",
+    "kelp-forest.part02.b64",
+    "kelp-forest.part03.b64",
+    "kelp-forest.part04.b64",
+    "kelp-forest.part05.b64",
+    "kelp-forest.part06.b64",
+    "kelp-forest.part07.b64",
+    "kelp-forest.part08.b64",
+    "kelp-forest.part09.b64",
+    "kelp-forest.part10.b64"
+  ]
+}
